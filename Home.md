@@ -1,7 +1,7 @@
 # Welcome to the Real Time Code Editor Wiki
 
 ## Roadmap
-The goal it to build, provide and maintain a easy to use code editor for everyone.
+The goal is to build, provide, and maintain a easy to use opensource web based real time code editor with no barrier to entry.
 
 ### Key focal points for developers and contributors
 * Opensource MIT License
