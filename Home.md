@@ -3,9 +3,13 @@
 ## Roadmap
 The goal it to build, provide and maintain a easy to use code editor for everyone to use.
 
-**Key focal point for the editor**
-* Ease of use
+### Key focal points for developers and contributors
+* Opensource MIT License
 * No barrier to entry
-* Code snippets for quick development
-* Great for Beginners and Pros to test thier code
+* Well notated code
+
+### Key focal points for the code editor
+* Ease of use UI
+* Easily accessible code tutorials and reference guide
+* Great for beginners or pros to test their code
 
