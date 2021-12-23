@@ -1,4 +1,4 @@
-# Welcome to the Real Time Code Editor<sub>TM</sub> Wiki
+# Welcome to the Real Time Code Editor <sub>TM</sub> Wiki
 
 ## Roadmap
 The goal is to build, provide, and maintain a easy to use opensource web based real time code editor with no barrier to entry.
